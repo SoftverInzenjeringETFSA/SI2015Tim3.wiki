@@ -7,6 +7,6 @@
 - Čongo Naida
 - Ćorović Nino
 
-## Projektni zadaci:
+###  Projektni zadaci:
 
 * [Zapisnik sa intervjua](https://github.com/SoftverInzenjeringETFSA/SI2015Tim3/blob/master/Intervju.pdf) 
