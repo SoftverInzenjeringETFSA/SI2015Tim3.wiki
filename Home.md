@@ -11,3 +11,4 @@
 
 * [Zapisnik sa intervjua](https://github.com/SoftverInzenjeringETFSA/SI2015Tim3/blob/master/Intervju.pdf) 
 * [Ponuda](https://github.com/SoftverInzenjeringETFSA/SI2015Tim3/blob/master/Ponuda.pdf)
+* [SRS](https://github.com/SoftverInzenjeringETFSA/SI2015Tim3/blob/master/Software%20Requirements%20Specification.pdf)
