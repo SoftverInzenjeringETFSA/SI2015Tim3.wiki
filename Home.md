@@ -14,3 +14,4 @@
 * [Software Requirements Specification](https://github.com/SoftverInzenjeringETFSA/SI2015Tim3/blob/master/Software%20Requirements%20Specification.pdf)
 * [User Interface Specification](https://github.com/SoftverInzenjeringETFSA/SI2015Tim3/blob/master/User%20Interface%20Specification.pdf)
 * [Dijagrami](https://github.com/SoftverInzenjeringETFSA/SI2015Tim3/blob/master/Dijagrami.pdf)
+* [Class diagram (slika)](https://github.com/SoftverInzenjeringETFSA/SI2015Tim3/blob/master/Upravljanje%20skladistem%20Class.jpg)
